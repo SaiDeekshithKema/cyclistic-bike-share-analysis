@@ -24,3 +24,5 @@ View the full interactive dashboard on Tableau Public:
 ## Tools & Data
 - **Data Cleaning & Aggregation:** SQL (exported summary CSVs: `01_overall_summary.csv` through `07_top_member_stations.csv`)
 - **Visualization:** Tableau Public
+
+View the full BigQuery SQL cleaning and analysis script: [sql/cyclistic_analysis.sql](sql/cyclistic_analysis.sql)
